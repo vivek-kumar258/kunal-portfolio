@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kunal Vishwakarma | Portfolio</title>
+
+```
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    :root {
+        --primary: #00d4ff;
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f8fafc;
+        --dim: #94a3b8;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+    }
+
+    .container {
+        max-width: 1000px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    /* HEADER */
+    header {
+        text-align: center;
+        padding: 80px 20px 60px;
+        border-bottom: 1px solid #334155;
+    }
+
+    h1 {
+        font-size: clamp(1.8rem, 5vw, 3rem);
+        background: linear-gradient(to right, #00d4ff, #0072ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+        color: var(--dim);
+        margin-top: 10px;
+        font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+    }
+
+    /* SECTIONS */
+    section {
+        padding: 50px 0;
+    }
+
+    h2 {
+        font-size: clamp(1.4rem, 4vw, 2rem);
+        margin-bottom: 20px;
+        border-left: 4px solid var(--primary);
+        padding-left: 12px;
+    }
+
+    p {
+        font-size: 0.95rem;
+    }
+
+    /* SKILLS */
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 15px;
+    }
+
+    .skill-card {
+        background: var(--card);
+        padding: 15px;
+        border-radius: 8px;
+        text-align: center;
+        border: 1px solid #334155;
+        transition: 0.3s;
+        font-size: 0.9rem;
+    }
+
+    .skill-card:hover {
+        transform: translateY(-5px);
+        border-color: var(--primary);
+    }
+
+    /* FLEX INFO */
+    .info-flex {
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+
+    .info-column {
+        flex: 1;
+        min-width: 260px;
+    }
+
+    .edu-item {
+        background: var(--card);
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+
+    .edu-item h3 {
+        color: var(--primary);
+        font-size: 1rem;
+    }
+
+    .edu-item p {
+        font-size: 0.85rem;
+        color: var(--dim);
+    }
+
+    /* SOFTWARE */
+    .software-list {
+        list-style: none;
+    }
+
+    .software-list li {
+        margin-bottom: 10px;
+        font-size: 0.9rem;
+    }
+
+    .software-list li::before {
+        content: "✔ ";
+        color: var(--primary);
+    }
+
+    /* FOOTER */
+    footer {
+        text-align: center;
+        padding: 25px;
+        font-size: 0.8rem;
+        color: var(--dim);
+    }
+
+    /* ================= MOBILE ================= */
+
+    @media (max-width: 768px) {
+
+        header {
+            padding: 60px 15px 40px;
+        }
+
+        section {
+            padding: 40px 0;
+        }
+
+        .info-flex {
+            flex-direction: column;
+        }
+
+        .skills-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 480px) {
+
+        .container {
+            padding: 12px;
+        }
+
+        .skills-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .skill-card {
+            padding: 12px;
+        }
+
+        header {
+            padding: 50px 10px 30px;
+        }
+    }
+
+</style>
+```
+
+</head>
+
+<body>
+
+<div class="container">
+
+```
+<!-- HEADER -->
+<header>
+    <h1>Kunal Vishwakarma</h1>
+    <p class="subtitle">Creative Video Editor & Graphic Designer</p>
+    <p style="margin-top:10px;">
+        Crafting engaging visuals and high-impact content for brands and social media.
+    </p>
+</header>
+
+<!-- ABOUT -->
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am a passionate Video Editor and Graphic Designer who specializes in creating
+        engaging, high-quality content for social media and brands. I focus on storytelling,
+        smooth transitions, and eye-catching visuals.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section>
+    <h2>Expertise</h2>
+    <div class="skills-grid">
+        <div class="skill-card">Video Editing</div>
+        <div class="skill-card">Motion Graphics</div>
+        <div class="skill-card">Color Grading</div>
+        <div class="skill-card">Typography</div>
+        <div class="skill-card">Social Media Design</div>
+        <div class="skill-card">Storytelling</div>
+    </div>
+</section>
+
+<!-- INFO -->
+<div class="info-flex">
+
+    <!-- EDUCATION -->
+    <section class="info-column">
+        <h2>Education</h2>
+
+        <div class="edu-item">
+            <h3>B.Com (Graduate)</h3>
+            <p>Commerce Stream</p>
+        </div>
+
+        <div class="edu-item">
+            <h3>12th Pass</h3>
+            <p>St. Brij Mohan Lal Senior Secondary School</p>
+        </div>
+
+        <div class="edu-item">
+            <h3>Design Certification</h3>
+            <p>MAAC - South Extension</p>
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE -->
+    <section class="info-column">
+        <h2>Tools & Software</h2>
+
+        <ul class="software-list">
+            <li>Adobe Premiere Pro</li>
+            <li>Adobe After Effects</li>
+            <li>Adobe Photoshop</li>
+            <li>Adobe Illustrator</li>
+        </ul>
+
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Kunal Vishwakarma | Portfolio
+</footer>
+```
+
+</div>
+
+</body>
+</html>
